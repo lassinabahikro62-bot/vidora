@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIDORA</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080810;color:white;font-family:Arial,sans-serif}
+header{height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid #292938}
+.logo{font-size:27px;font-weight:900;color:#ff315e}
+header span{font-size:23px}
+.tabs{display:flex;justify-content:center;gap:30px;padding:17px}
+.tabs b{color:#aaa}
+.tabs .active{color:white;border-bottom:3px solid #ff315e;padding-bottom:7px}
+.feed{max-width:480px;margin:auto;padding:10px}
+.video{height:65vh;min-height:400px;max-height:650px;background:linear-gradient(145deg,#29204a,#10101e,#4c163d);border-radius:16px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.placeholder{text-align:center;color:#ddd}
+.placeholder strong{display:block;font-size:45px;margin-bottom:10px}
+.info{position:absolute;bottom:20px;left:15px}
+.actions{position:absolute;right:12px;bottom:75px;display:grid;gap:23px;text-align:center}
+.actions button{background:#ffffff20;border:0;color:white;font-size:23px;border-radius:50%;width:45px;height:45px}
+.actions small{display:block;font-size:11px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#10101b;border-top:1px solid #333;display:flex;justify-content:space-around;padding:13px 0}
+nav button{background:none;border:0;color:white;font-size:12px}
+nav button strong{display:block;font-size:22px;margin-bottom:4px}
+.live{color:#ff315e}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">VIDORA</div>
+<span>⌕　♡</span>
+</header>
+<div class="tabs">
+<b class="active">Pour toi</b>
+<b>Abonnements</b>
+<b class="live">LIVE</b>
+</div>
+<main class="feed">
+<div class="video">
+<div class="placeholder">
+<strong>▶</strong>
+VIDORA
+<p>Les vidéos commencent ici</p>
+</div>
+<div class="info">
+<b>@createur_vidora</b>
+<p>Bienvenue sur VIDORA ! 🔥</p>
+</div>
+<div class="actions">
+<div><button>♥</button><small>J'aime</small></div>
+<div><button>●</button><small>Commenter</small></div>
+<div><button>➤</button><small>Partager</small></div>
+<div><button>＋</button><small>Suivre</small></div>
+</div>
+</div>
+</main>
+<nav>
+<button><strong>⌂</strong>Accueil</button>
+<button><strong>⌕</strong>Découvrir</button>
+<button><strong>＋</strong>Publier</button>
+<button><strong>◉</strong>LIVE</button>
+<button><strong>♙</strong>Profil</button>
+</nav>
+</body>
+</html>
